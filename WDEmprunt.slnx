@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WDEmprunt.Api/WDEmprunt.Api.csproj" />
+  <Project Path="WDEmprunt.Tests/WDEmprunt.Tests.csproj" />
+</Solution>
